@@ -1,5 +1,6 @@
-FROM node:22
+
+FROM node:lts
 WORKDIR /usr/src/app
-# RUN pip install -r requirements.txt
-COPY . /usr/src/app
-CMD http-server
+COPY client ./
+RUN npm install
+CMD npm start

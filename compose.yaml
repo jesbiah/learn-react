@@ -1,0 +1,10 @@
+
+services:
+  app:
+    build: .
+    volumes:
+      - ./:/usr/src/app/etc
+      - client-data:/usr/src/app/node_modules
+
+volumes:
+  client-data:
