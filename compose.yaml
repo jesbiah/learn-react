@@ -1,0 +1,12 @@
+
+services:
+  app:
+    build: .
+    ports:
+      - 3000:3000
+    volumes:
+      - ./client:/usr/src/app/
+      - client-data:/usr/src/app/node_modules
+
+volumes:
+  client-data:
