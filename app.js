@@ -20,6 +20,8 @@ function AdminPanel() {
 }
 
 function MyButton() {
+
+    // This is set for each MyButton component (like how session is defined for one but each gets its own)
     const [count, setCount] = useState(0);
 
     function handleClick() {
