@@ -1,6 +1,7 @@
 import {render, screen} from '@testing-library/react';
+import '@testing-library/jest-dom';
 
 import Square from '../App.js';
 
-render(Square);
-test(expect(screen.getByText('X')).toBeInTheDocument());
+render(<Square />);
+test('Test X in square', () => expect(screen.getAllByText('X').length).toBeGreaterThan(0));
