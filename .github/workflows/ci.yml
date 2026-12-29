@@ -13,4 +13,4 @@ jobs:
     - uses: actions/checkout@v7
     - name: Run React Tests
       run: |
-        docker compose run --build app npm test
+        docker compose run -e CI=true --build app npm test
