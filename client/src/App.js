@@ -6,19 +6,19 @@ export default function Board() {
   return (
     <>
       <div className="board-row">
-        <Square />
-        <Square />
-        <Square />
+        <Square value="1" />
+        <Square value="" />
+        <Square value="" />
       </div>
       <div className="board-row">
-        <Square />
-        <Square />
-        <Square />
+        <Square value="" />
+        <Square value="" />
+        <Square value="" />
       </div>
       <div className="board-row">
-        <Square />
-        <Square />
-        <Square />
+        <Square value="" />
+        <Square value="" />
+        <Square value="" />
       </div>
     </>
   );
