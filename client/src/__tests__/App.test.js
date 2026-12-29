@@ -58,7 +58,7 @@ test('Test X declared winner', async () => {
     // X
     await user.click(squares[6]);
 
-    expect(screen.getByText('Winner: ').innerHTML).toContain('X');
+    expect(screen.getByText('Winner: X'));
 })
 
 test('Test O declared winner', async () => {
@@ -84,5 +84,5 @@ test('Test O declared winner', async () => {
     // O
     await user.click(squares[6]);
 
-    expect(screen.getByText('Winner: ').innerHTML).toContain('X');
+    expect(screen.getByText('Winner: O'));
 })
