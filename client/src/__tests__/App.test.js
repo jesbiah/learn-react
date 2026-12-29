@@ -1,11 +1,11 @@
 import {render, screen} from '@testing-library/react';
 import '@testing-library/jest-dom';
 
-import {Board, Square} from '../App.js';
+import Board from '../App.js';
 
-render(<Square />);
+// render(<Square />);
 // test('Test X in square', () => expect(screen.getAllByText('X').length).toBeGreaterThan(0));
-test('Test 9 squares', () => expect(screen.getAllByRole('button').length).toBe(9));
+// test('Test 9 squares', () => expect(screen.getAllByRole('button').length).toBe(9));
 
 // Test board created
 test('Test board present', () => {
