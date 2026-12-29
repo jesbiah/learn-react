@@ -1,5 +1,7 @@
-import {render, screen} from '@testing-library/react';
 import '@testing-library/jest-dom';
+
+import {render, screen} from '@testing-library/react';
+import userEvent from '@testing-library/user-event'
 
 import Board, { Square } from '../App.js';
 
@@ -27,3 +29,11 @@ test('Test board with consecutive numbered squares', () => {
         expect(squares[i].innerHTML).toContain((i + 1).toString());
     }
 });
+
+test('Test square renders \'X\' when clicked', async () => {
+    const user = userEvent.setup();
+    render(<Board />);
+    let square = document.querySelector('button');
+    await user.click(square);
+    expect(square.innerHTML).toContain('X'); 
+})
